@@ -35,12 +35,12 @@ Successfully configured and evaluated a 21-node IoT network using Cooja, conduct
 </div>
 <div align="center">
     <h3>IoT Network Topology </h3>
-    <img src="power_consumption.png" alt="Average Power Consumption" height="30%" width="30%">
+    <img src="power_consumption.png" alt="Average Power Consumption" height="50%" width="50%">
     <p>Average Power Consumption for 5 scenarios.</p>
 </div>
 <div align="center">
     <h3>Packet delivery ratio </h3>
-    <img src="pdr.png" alt="PDR" height="30%" width="30%">
+    <img src="pdr.png" alt="PDR" height="50%" width="50%">
     <p>Packet Delivery Ratio for 5 scenarios</p>
 </div>
 
